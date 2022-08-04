@@ -11,5 +11,5 @@ Como funciona o Chestlink?
 
 **Você pode criar autocrafters. enquanto olha para uma crafting table segurando uma placa, basta digitar o comando: /autocraft add <nome>**
 
-**Você também pode criar filtros para funis, basta colocar um item frame com o item que quer dentro dele
+**Você também pode criar filtros para funis, basta colocar um item frame com o item que quer dentro dele**
 ![AiEZ6ic](https://user-images.githubusercontent.com/74441654/182885925-f049501d-69f1-4e80-a4c7-060c427366b7.png)
